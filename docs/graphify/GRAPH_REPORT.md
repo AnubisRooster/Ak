@@ -1,4 +1,4 @@
-# Graph Report - Ak  (2026-12-15)
+# Graph Report - Ak  (2026-12-21)
 
 ## Corpus Check
 - Corpus is ~14,723 words - fits in a single context window. You may not need a graph.
